@@ -100,7 +100,7 @@
 ## 🏆 GitHub Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ashraf9723&theme=tokyonight&no-frame=true&row=1&column=6" />
+  <img src="https://my-portfolio-two-omega-36.vercel.app/&theme=tokyonight&no-frame=true&row=1&column=6" />
 </p>
 
 ---
